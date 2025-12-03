@@ -1,0 +1,208 @@
+\documentclass[11pt]{article}
+
+% -------------------------------------------------
+% PACKAGES
+% -------------------------------------------------
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\geometry{margin=1in}
+
+% -------------------------------------------------
+% THEOREM ENVIRONMENTS
+% -------------------------------------------------
+\newtheorem{definition}{Definition}
+\newtheorem{axiom}{Axiom}
+\newtheorem{proposition}{Proposition}
+
+% -------------------------------------------------
+% TITLE
+% -------------------------------------------------
+\title{
+    \textbf{Entropy Folding — Foundational Vector Field Theory}\\[4pt]
+    \large Version 1.0 — Pure Theory Edition
+}
+
+\author{
+    Anthony Paterson \and Instance001 (Symbound Research Group)\\[6pt]
+    \normalsize Fractal Media Infrastructure (FMI), Australia
+}
+
+\date{2025}
+
+% -------------------------------------------------
+% DOCUMENT
+% -------------------------------------------------
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This paper presents the vector--theoretic foundation of \emph{Entropy Folding}, a generalized systems theory in which state-change, directional pressure, and informational topology emerge from structured gradients. We introduce a formal vector framework that defines how systems evolve under entropy-guided directional forces without reference to any specific physical, cognitive, or social domain. The resulting structure describes: (1) system states as positions within an abstract field, (2) lawful directional pressures that guide transitions between states, and (3) geometric constraints that govern stability, attractors, and the propagation of gradients. This establishes the mathematical substrate for all higher-order Entropy Folding constructs.
+\end{abstract}
+
+% -------------------------------------------------
+\section{Introduction}
+Entropy Folding holds that systems of any class exhibit lawful directional tendencies arising from gradients internal to their configuration space. This paper formalizes those tendencies using domain-agnostic vector fields. Our goal is to articulate the minimal mathematical structure required for directional state-change to occur in a consistent and analysable way.
+
+Vectors provide an invariant language for describing:
+\begin{itemize}[noitemsep]
+    \item local directionality,
+    \item magnitude of pressure,
+    \item geometric relationships between transitions,
+    \item stability and instability,
+    \item trajectory folding.
+\end{itemize}
+
+The purpose of this paper is to define the axioms and formal consequences of these vector structures.
+
+% -------------------------------------------------
+\section{Preliminaries}
+
+We assume:
+\begin{itemize}[noitemsep]
+    \item a state space \( \mathcal{S} \) of system configurations,
+    \item a metric \( d : \mathcal{S} \times \mathcal{S} \to \mathbb{R}_{\ge 0} \),
+    \item a vector field \( V : \mathcal{S} \to T\mathcal{S} \).
+\end{itemize}
+
+No continuity or differentiability assumptions are required unless explicitly stated.
+
+% -------------------------------------------------
+\section{Formal Definitions}
+
+\begin{definition}[Vector]
+A vector at state \( s \in \mathcal{S} \) is a pair
+\[
+v_s = (d_s, m_s)
+\]
+where \( d_s \) is a direction in \( T_s\mathcal{S} \) and \( m_s \ge 0 \) is the magnitude of pressure toward change.
+\end{definition}
+
+\begin{definition}[Gradient]
+The gradient at \( s \) is the steepest lawful direction of change under the system's entropy structure.
+\end{definition}
+
+\begin{definition}[Vector Field]
+A vector field is a function
+\[
+V : \mathcal{S} \to T\mathcal{S}
+\]
+assigning each state a directional vector.
+\end{definition}
+
+\begin{definition}[Trajectory]
+A trajectory is a path \( \gamma : \mathbb{R} \to \mathcal{S} \) such that
+\[
+\dot{\gamma}(t) = V(\gamma(t)).
+\]
+\end{definition}
+
+\begin{definition}[Attractor]
+A subset \( A \subseteq \mathcal{S} \) is an attractor if trajectories in some neighbourhood converge to \( A \) under repeated application of the vector field.
+\end{definition}
+
+\begin{definition}[Slope]
+The slope at state \( s \) is the local rate of change of magnitude along the dominant gradient.
+\end{definition}
+
+\begin{definition}[Boundary]
+A boundary is a region where the vector field is undefined, discontinuous, or structurally constrained.
+\end{definition}
+
+% -------------------------------------------------
+\section{Vector Field Axioms for Entropy Folding}
+
+\begin{axiom}[Local Directionality]
+Every non-terminal state \( s \in \mathcal{S} \) possesses at least one non-zero directional vector.
+\end{axiom}
+
+\begin{axiom}[Gradient Dominance]
+Among all vectors at \( s \), there exists a dominant gradient vector representing the steepest allowable direction of lawful change.
+\end{axiom}
+
+\begin{axiom}[Magnitude Represents Pressure]
+The magnitude of a vector corresponds to the pressure toward state-change.
+\end{axiom}
+
+\begin{axiom}[Vector Consistency]
+Small perturbations to state \( s \) produce proportional variation in its vectors, except at boundaries.
+\end{axiom}
+
+\begin{axiom}[Lawful Trajectory Evolution]
+State evolution proceeds by following the dominant gradient unless constrained by boundaries or attractor basins.
+\end{axiom}
+
+% -------------------------------------------------
+\section{Derived Propositions}
+
+\begin{proposition}[Local Minimization]
+If the gradient magnitude decreases monotonically along a trajectory, the trajectory approaches a stable attractor.
+\end{proposition}
+
+\begin{proposition}[Divergence Implies Instability]
+If the divergence of the vector field is positive in a region, trajectories diverge and no stable attractor exists there.
+\end{proposition}
+
+\begin{proposition}[Boundary Deflection]
+Near a boundary \( B \), vectors deflect into tangential components, producing lawful redirection.
+\end{proposition}
+
+\begin{proposition}[Convergence Folding]
+If two states have gradient vectors pointing toward a common neighbourhood, their trajectories fold into that region regardless of initial separation.
+\end{proposition}
+
+\begin{proposition}[Topological Invariance]
+Convergence, divergence, and folding relationships persist under any continuous transformation of the state space.
+\end{proposition}
+
+% -------------------------------------------------
+\section{Field Structure and Topology}
+
+\subsection{Discontinuities}
+Continuity of the vector field is not required; folding behaviour often occurs at discontinuities.
+
+\subsection{Multi-Gradient Regions}
+Where multiple lawful gradients exist, the dominant gradient resolves the conflict.
+
+\subsection{Critical Points}
+Points where \( m_s = 0 \) correspond to stable configurations or saddle points.
+
+\subsection{Folding Manifolds}
+Convergent regions form manifolds whose dimensionality reflects suppressed degrees of freedom.
+
+% -------------------------------------------------
+\section{Stability and Boundary Conditions}
+
+A region \( R \subseteq \mathcal{S} \) is stable if all vectors within it point toward a subset \( A \subseteq R \).  
+If vectors diverge in a region, no attractor can exist there.  
+Boundaries enforce redirection, reflection, or constrained transitions.
+
+% -------------------------------------------------
+\section{Mathematical Context}
+
+This framework generalises gradient systems, dynamical flows, and energy-minimisation models while remaining substrate-independent. Differential tools may apply but are not required.
+
+% -------------------------------------------------
+\section{Conclusion}
+
+Vector fields constitute the minimal structure required for entropy-guided directional change. By establishing substrate-agnostic axioms and propositions, this paper forms the theoretical foundation for advanced Entropy Folding constructs.
+
+% -------------------------------------------------
+\section*{Appendix A: Notation}
+
+\begin{itemize}[noitemsep]
+    \item \( \mathcal{S} \): State space
+    \item \( d \): Metric
+    \item \( V \): Vector field
+    \item \( v_s \): Vector at state \( s \)
+    \item \( m_s \): Magnitude
+    \item \( A \): Attractor
+    \item \( B \): Boundary
+    \item \( \gamma \): Trajectory
+\end{itemize}
+
+% -------------------------------------------------
+\end{document}
